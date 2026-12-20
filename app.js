@@ -239,8 +239,8 @@ function escapeHtml(value) {
     .replace(/&/g, '&')
     .replace(/</g, '<')
     .replace(/>/g, '>')
-    .replace(/"/g, '"')
-    .replace(/'/g, ''');
+   .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
 }
 
 async function loadApprovedTeams() {
