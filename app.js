@@ -1,5 +1,5 @@
-const SUPABASE_URL = ""; // Вставьте URL проекта Supabase
-const SUPABASE_ANON_KEY = ""; // Вставьте anon/public key проекта Supabase
+const SUPABASE_URL = "https://luohioogpolbydvvuyls.supabase.co"; // Вставьте URL проекта Supabase
+const SUPABASE_ANON_KEY = "sb_publishable_bJBJPpYVmfzTnVonnrDpwQ__-rfyLXX"; // Вставьте anon/public key проекта Supabase
 let db = null;
 if (window.supabase && SUPABASE_URL && SUPABASE_ANON_KEY) {
   db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
