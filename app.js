@@ -244,7 +244,9 @@ function escapeHtml(value) {
 }
 
 async function loadApprovedTeams() {
-  const container = document.getElementById('teams-list');
+  const container =
+  document.getElementById('teams-list') ||
+  document.querySelector('#teams .empty-state, #teams .teams-grid, #teams > div > div:last-child');
   if (!container || !db) return;
 
   const { data, error } = await db
