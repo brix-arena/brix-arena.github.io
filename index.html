@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <title>VEXA ESPORTS — Турниры Counter-Strike 2</title>
+  <meta name="description" content="VEXA ESPORTS — соревновательная платформа и турниры Counter-Strike 2. Регистрация команд, регламент, результаты и турнирная сетка.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://YOUR-USERNAME.github.io/vexa-esports/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VEXA ESPORTS">
+  <meta property="og:description" content="Твоя команда. Твоя битва. Твоя победа.">
+  <meta property="og:image" content="assets/og-cover.svg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="VEXA ESPORTS home">
+      <span class="brand-mark">V<span>.</span></span>
+      <span class="brand-name">VEXA <b>ESPORTS</b></span>
+    </a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Открыть меню">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" data-i18n="nav_home">Главная</a>
+      <a href="#tournament" data-i18n="nav_tournament">Турнир</a>
+      <a href="#rules" data-i18n="nav_rules">Регламент</a>
+      <a href="#teams" data-i18n="nav_teams">Команды</a>
+      <a href="#bracket" data-i18n="nav_bracket">Сетка</a>
+      <a href="#results" data-i18n="nav_results">Результаты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-switch" id="langSwitch" type="button">EN</button>
+      <a class="button button-small button-red" href="#register" data-i18n="nav_register">Регистрация</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero page-section" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span><span data-i18n="hero_eyebrow">НЕЗАВИСИМАЯ КИБЕРСПОРТИВНАЯ ПЛАТФОРМА</span></div>
+        <h1>VEXA<br><em>ESPORTS</em></h1>
+        <p class="hero-subtitle" data-i18n="hero_subtitle">ТВОЯ КОМАНДА. ТВОЯ БИТВА. ТВОЯ ПОБЕДА.</p>
+        <p class="hero-copy" data-i18n="hero_copy">Соревновательная площадка для Counter-Strike 2. Собери состав, докажи своё мастерство и пройди путь до чемпионского титула.</p>
+        <div class="hero-buttons">
+          <a class="button button-red" href="#register" data-i18n="hero_cta">Подать заявку <span>↗</span></a>
+          <a class="button button-ghost" href="#tournament" data-i18n="hero_more">О турнире</a>
+        </div>
+        <div class="hero-meta"><span>COUNTER-STRIKE 2</span><i></i><span>5 VS 5</span><i></i><span>ORGANIZED BY TATI & WERBYGOD</span></div>
+      </div>
+      <div class="hero-side-label">COMPETE / DOMINATE / WIN</div>
+      <div class="hero-index">01 <span>—</span> 06</div>
+    </section>
+
+    <section class="ticker" aria-label="VEXA slogan"><div>VEXA ESPORTS <b>✳</b> COMPETE WITH HONOR <b>✳</b> PLAY TO WIN <b>✳</b> VEXA ESPORTS <b>✳</b> COMPETE WITH HONOR <b>✳</b></div></section>
+
+    <section class="section page-section" id="tournament">
+      <div class="section-heading">
+        <div><div class="eyebrow red">01 / <span data-i18n="section_overview">ОБЗОР</span></div><h2 data-i18n="tournament_title">ТУРНИР <em>VEXA</em></h2></div>
+        <p data-i18n="tournament_intro">Соревнование строится на прозрачных правилах, честной игре и равных условиях для каждого участника.</p>
+      </div>
+      <div class="stat-grid">
+        <article class="stat-card"><span class="stat-number">5<span>V</span>5</span><span data-i18n="stat_format">Формат матчей</span></article>
+        <article class="stat-card"><span class="stat-number">8–16</span><span data-i18n="stat_teams">Планируемое число команд</span></article>
+        <article class="stat-card"><span class="stat-number">DE</span><span data-i18n="stat_system">Double Elimination</span></article>
+        <article class="stat-card"><span class="stat-number">02</span><span data-i18n="stat_subs">Запасных игрока максимум</span></article>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">◈</div><h3 data-i18n="feature_fair">ЧЕСТНАЯ ИГРА</h3><p data-i18n="feature_fair_desc">Единые правила, контроль нарушений и понятная система протестов.</p></article>
+        <article class="feature-card"><div class="feature-icon">⌁</div><h3 data-i18n="feature_comp">СОРЕВНОВАНИЕ</h3><p data-i18n="feature_comp_desc">Турнирная система Double Elimination: два поражения — выбывание.</p></article>
+        <article class="feature-card"><div class="feature-icon">✳</div><h3 data-i18n="feature_trans">ПРОЗРАЧНОСТЬ</h3><p data-i18n="feature_trans_desc">Публикация результатов, регламента и решений администрации.</p></article>
+      </div>
+      <div class="notice"><b data-i18n="notice_label">СТАТУС ПРОЕКТА</b><span data-i18n="notice_text">Регистрация и даты проведения будут объявлены после утверждения организаторами. Следите за обновлениями.</span></div>
+    </section>
+
+    <section class="section section-dark page-section" id="rules">
+      <div class="section-heading">
+        <div><div class="eyebrow red">02 / <span data-i18n="section_documents">ДОКУМЕНТЫ</span></div><h2 data-i18n="rules_title">ОФИЦИАЛЬНЫЙ <em>РЕГЛАМЕНТ</em></h2></div>
+        <p data-i18n="rules_intro">Правила обязательны для всех команд, игроков и представителей, участвующих в соревновании.</p>
+      </div>
+      <div class="rules-layout">
+        <div class="rules-list" id="rulesList"></div>
+        <aside class="rules-aside"><div class="aside-number">VEXA<br><span>RULEBOOK</span></div><p data-i18n="rules_aside">Полная версия регламента должна быть опубликована и подтверждена участниками до начала матчей.</p><a class="text-link" href="#register" data-i18n="rules_link">Перейти к регистрации ↗</a></aside>
+      </div>
+    </section>
+
+    <section class="section page-section" id="register">
+      <div class="section-heading">
+        <div><div class="eyebrow red">03 / <span data-i18n="section_application">ЗАЯВКА</span></div><h2 data-i18n="register_title">РЕГИСТРАЦИЯ <em>КОМАНДЫ</em></h2></div>
+        <p data-i18n="register_intro">Заполните заявку от имени капитана. Отправка формы не означает автоматического допуска — администрация должна подтвердить состав.</p>
+      </div>
+      <form class="registration-form" id="registrationForm">
+        <div class="form-topline"><span data-i18n="form_required">ПОЛЯ, ОТМЕЧЕННЫЕ *, ОБЯЗАТЕЛЬНЫ</span><span>VEXA / REG-01</span></div>
+        <div class="form-grid">
+          <label><span data-i18n="team_name">Название команды *</span><input name="team_name" required maxlength="50" placeholder="Например, VEXA Academy"></label>
+          <label><span data-i18n="captain">Капитан команды *</span><input name="captain" required maxlength="60" placeholder="Игровой ник"></label>
+          <label><span data-i18n="contact">Контакт для связи *</span><input name="contact" required maxlength="120" placeholder="Discord / Telegram"></label>
+          <label><span data-i18n="steam">Steam-профиль капитана *</span><input name="steam_url" required maxlength="250" placeholder="https://steamcommunity.com/..."></label>
+        </div>
+        <div class="roster-title"><span data-i18n="roster">СОСТАВ КОМАНДЫ</span><small data-i18n="roster_hint">5 основных игроков + до 2 запасных</small></div>
+        <div class="form-grid roster-grid">
+          <label><span data-i18n="player1">Игрок 1 — капитан *</span><input name="player1" required maxlength="60"></label>
+          <label><span data-i18n="player2">Игрок 2 *</span><input name="player2" required maxlength="60"></label>
+          <label><span data-i18n="player3">Игрок 3 *</span><input name="player3" required maxlength="60"></label>
+          <label><span data-i18n="player4">Игрок 4 *</span><input name="player4" required maxlength="60"></label>
+          <label><span data-i18n="player5">Игрок 5 *</span><input name="player5" required maxlength="60"></label>
+          <label><span data-i18n="player6">Запасной 1</span><input name="player6" maxlength="60"></label>
+          <label><span data-i18n="player7">Запасной 2</span><input name="player7" maxlength="60"></label>
+        </div>
+        <label class="checkbox-label"><input type="checkbox" name="accept_rules" required><span data-i18n="accept_rules">Подтверждаю, что ознакомился(ась) с регламентом и согласен(на) с правилами обработки заявки. *</span></label>
+        <button class="button button-red submit-button" type="submit"><span data-i18n="send_application">Отправить заявку</span><b>↗</b></button>
+        <p class="form-status" id="formStatus" role="status"></p>
+        <p class="form-footnote" data-i18n="form_note">Не отправляйте пароли Steam или коды подтверждения. Организаторы никогда их не запрашивают.</p>
+      </form>
+    </section>
+
+    <section class="section section-dark page-section" id="teams">
+      <div class="section-heading">
+        <div><div class="eyebrow red">04 / <span data-i18n="section_participants">УЧАСТНИКИ</span></div><h2 data-i18n="teams_title">КОМАНДЫ <em>ТУРНИРА</em></h2></div>
+        <p data-i18n="teams_intro">Список команд будет опубликован после проверки и подтверждения заявок.</p>
+      </div>
+      <div class="empty-state"><span>V /</span><b data-i18n="teams_empty">СОСТАВЫ ПОКА НЕ ОПУБЛИКОВАНЫ</b><small data-i18n="teams_empty_desc">Подтверждённые команды появятся здесь.</small></div>
+      <div id="publicTeams" class="public-teams"></div>
+    </section>
+
+    <section class="section page-section" id="bracket">
+      <div class="section-heading">
+        <div><div class="eyebrow red">05 / <span data-i18n="section_competition">СОРЕВНОВАНИЕ</span></div><h2 data-i18n="bracket_title">ТУРНИРНАЯ <em>СЕТКА</em></h2></div>
+        <p data-i18n="bracket_intro">Сетка будет опубликована после закрытия регистрации и жеребьёвки.</p>
+      </div>
+      <div class="bracket-placeholder"><div class="bracket-round"><small>UPPER BRACKET</small><div>Команда 01 <b>—</b></div><div>Команда 02 <b>—</b></div><div>Команда 03 <b>—</b></div><div>Команда 04 <b>—</b></div></div><div class="bracket-center">VEXA<br><span>CHAMPIONSHIP</span></div><div class="bracket-round"><small>LOWER BRACKET</small><div>Ожидание матчей <b>—</b></div><div>Ожидание матчей <b>—</b></div><div>Ожидание матчей <b>—</b></div><div>Ожидание матчей <b>—</b></div></div></div>
+    </section>
+
+    <section class="section section-dark page-section" id="results">
+      <div class="section-heading">
+        <div><div class="eyebrow red">06 / <span data-i18n="section_stats">СТАТИСТИКА</span></div><h2 data-i18n="results_title">РЕЗУЛЬТАТЫ <em>МАТЧЕЙ</em></h2></div>
+        <p data-i18n="results_intro">Официальные результаты и итоговые таблицы появятся после начала соревнования.</p>
+      </div>
+      <div class="empty-state"><span>00 : 00</span><b data-i18n="results_empty">МАТЧИ ЕЩЁ НЕ ПРОВОДИЛИСЬ</b><small data-i18n="results_empty_desc">Здесь будут опубликованы подтверждённые результаты.</small></div>
+    </section>
+
+    <section class="organizers page-section">
+      <div class="eyebrow red">THE PEOPLE BEHIND VEXA</div>
+      <h2 data-i18n="organizers_title">ОРГАНИЗАТОРЫ <em>ПРОЕКТА</em></h2>
+      <div class="organizer-grid"><div class="organizer"><span>01 / ORGANIZER</span><b>TATI</b></div><div class="organizer"><span>02 / ORGANIZER</span><b>WERBYGOD</b></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home"><span class="brand-mark">V<span>.</span></span><span class="brand-name">VEXA <b>ESPORTS</b></span></a>
+    <p data-i18n="footer_text">Независимый турнирный проект по Counter-Strike 2.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> VEXA ESPORTS</span><span data-i18n="footer_rights">Все права на материалы проекта принадлежат их авторам.</span><a href="#admin">ADMIN ↗</a></div>
+  </footer>
+
+  <section class="admin-section" id="admin">
+    <div class="admin-card">
+      <div class="eyebrow red">VEXA / CONTROL PANEL</div>
+      <h2 data-i18n="admin_title">ПАНЕЛЬ <em>АДМИНИСТРАТОРА</em></h2>
+      <p data-i18n="admin_desc">Вход только для уполномоченных организаторов Tati и werbygod.</p>
+      <form id="loginForm" class="admin-login">
+        <label><span data-i18n="email">Электронная почта</span><input type="email" name="email" required autocomplete="username"></label>
+        <label><span data-i18n="password">Пароль</span><input type="password" name="password" required autocomplete="current-password"></label>
+        <button class="button button-red" type="submit" data-i18n="admin_login">Войти в панель</button>
+      </form>
+      <p class="form-status" id="loginStatus" role="status"></p>
+      <div id="adminDashboard" hidden>
+        <div class="admin-toolbar"><b data-i18n="applications">ЗАЯВКИ КОМАНД</b><button class="button button-ghost button-small" id="refreshApplications" data-i18n="refresh">Обновить</button><button class="button button-ghost button-small" id="logoutButton" data-i18n="logout">Выйти</button></div>
+        <div id="applicationsList"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
