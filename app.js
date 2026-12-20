@@ -234,3 +234,46 @@ async function loadApplications() {
 function escapeHtml(v) {
   return String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
+function escapeHtml(value) {
+  return String(value ?? '')
+    .replace(/&/g, '&')
+    .replace(/</g, '<')
+    .replace(/>/g, '>')
+    .replace(/"/g, '"')
+    .replace(/'/g, ''');
+}
+
+async function loadApprovedTeams() {
+  const container = document.getElementById('teams-list');
+  if (!container || !db) return;
+
+  const { data, error } = await db
+    .from('approved_teams')
+    .select('id, team_name, captain, player1, player2, player3, player4, player5, player6, player7')
+    .order('created_at', { ascending: true });
+
+  if (error || !data || data.length === 0) return;
+
+  container.innerHTML = data
+    .map((team) => {
+      const mainRoster = [team.player1, team.player2, team.player3, team.player4, team.player5]
+        .filter(Boolean);
+      const subs = [team.player6, team.player7].filter(Boolean);
+      const rosterText = mainRoster.join(', ');
+      const subsText = subs.length ? `Запас: ${subs.join(', ')}` : '';
+
+      return `
+        <article class="team-card">
+          <h3>${escapeHtml(team.team_name || 'Team')}</h3>
+          <p>Капитан: ${escapeHtml(team.captain || '—')}</p>
+          <p>${escapeHtml(rosterText)}</p>
+          ${subsText ? `<p>${escapeHtml(subsText)}</p>` : ''}
+        </article>
+      `;
+    })
+    .join('');
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  loadApprovedTeams();
+});
