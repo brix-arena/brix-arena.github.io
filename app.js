@@ -6,75 +6,231 @@ if (window.supabase && SUPABASE_URL && SUPABASE_ANON_KEY) {
 }
 
 const translations = {
-ru:{
-nav_home:"Главная",nav_tournament:"Турнир",nav_rules:"Регламент",nav_teams:"Команды",nav_bracket:"Сетка",nav_results:"Результаты",nav_register:"Регистрация",
-hero_eyebrow:"НЕЗАВИСИМАЯ КИБЕРСПОРТИВНАЯ ПЛАТФОРМА",hero_subtitle:"ТВОЯ КОМАНДА. ТВОЯ БИТВА. ТВОЯ ПОБЕДА.",hero_copy:"Соревновательная площадка для Counter-Strike 2. Собери состав, докажи своё мастерство и пройди путь до чемпионского титула.",hero_cta:"Подать заявку",hero_more:"О турнире",
-section_overview:"ОБЗОР",tournament_title:"ТУРНИР <em>VEXA</em>",tournament_intro:"Соревнование строится на прозрачных правилах, честной игре и равных условиях для каждого участника.",stat_format:"Формат матчей",stat_teams:"Планируемое число команд",stat_system:"Double Elimination",stat_subs:"Запасных игрока максимум",
-feature_fair:"ЧЕСТНАЯ ИГРА",feature_fair_desc:"Единые правила, контроль нарушений и понятная система протестов.",feature_comp:"СОРЕВНОВАНИЕ",feature_comp_desc:"Турнирная система Double Elimination: два поражения — выбывание.",feature_trans:"ПРОЗРАЧНОСТЬ",feature_trans_desc:"Публикация результатов, регламента и решений администрации.",notice_label:"СТАТУС ПРОЕКТА",notice_text:"Регистрация и даты проведения будут объявлены после утверждения организаторами. Следите за обновлениями.",
-section_documents:"ДОКУМЕНТЫ",rules_title:"ОФИЦИАЛЬНЫЙ <em>РЕГЛАМЕНТ</em>",rules_intro:"Правила обязательны для всех команд, игроков и представителей, участвующих в соревновании.",rules_aside:"Полная версия регламента должна быть опубликована и подтверждена участниками до начала матчей.",rules_link:"Перейти к регистрации ↗",
-section_application:"ЗАЯВКА",register_title:"РЕГИСТРАЦИЯ <em>КОМАНДЫ</em>",register_intro:"Заполните заявку от имени капитана. Отправка формы не означает автоматического допуска — администрация должна подтвердить состав.",form_required:"ПОЛЯ, ОТМЕЧЕННЫЕ *, ОБЯЗАТЕЛЬНЫ",team_name:"Название команды *",captain:"Капитан команды *",contact:"Контакт для связи *",steam:"Steam-профиль капитана *",roster:"СОСТАВ КОМАНДЫ",roster_hint:"5 основных игроков + до 2 запасных",player1:"Игрок 1 — капитан *",player2:"Игрок 2 *",player3:"Игрок 3 *",player4:"Игрок 4 *",player5:"Игрок 5 *",player6:"Запасной 1",player7:"Запасной 2",accept_rules:"Подтверждаю, что ознакомился(ась) с регламентом и согласен(на) с правилами обработки заявки. *",send_application:"Отправить заявку",form_note:"Не отправляйте пароли Steam или коды подтверждения. Организаторы никогда их не запрашивают.",
-section_participants:"УЧАСТНИКИ",teams_title:"КОМАНДЫ <em>ТУРНИРА</em>",teams_intro:"Список команд будет опубликован после проверки и подтверждения заявок.",teams_empty:"СОСТАВЫ ПОКА НЕ ОПУБЛИКОВАНЫ",teams_empty_desc:"Подтверждённые команды появятся здесь.",
-section_competition:"СОРЕВНОВАНИЕ",bracket_title:"ТУРНИРНАЯ <em>СЕТКА</em>",bracket_intro:"Сетка будет опубликована после закрытия регистрации и жеребьёвки.",
-section_stats:"СТАТИСТИКА",results_title:"РЕЗУЛЬТАТЫ <em>МАТЧЕЙ</em>",results_intro:"Официальные результаты и итоговые таблицы появятся после начала соревнования.",results_empty:"МАТЧИ ЕЩЁ НЕ ПРОВОДИЛИСЬ",results_empty_desc:"Здесь будут опубликованы подтверждённые результаты.",
-organizers_title:"ОРГАНИЗАТОРЫ <em>ПРОЕКТА</em>",footer_text:"Независимый турнирный проект по Counter-Strike 2.",footer_rights:"Все права на материалы проекта принадлежат их авторам.",admin_title:"ПАНЕЛЬ <em>АДМИНИСТРАТОРА</em>",admin_desc:"Вход только для уполномоченных организаторов Tati и werbygod.",email:"Электронная почта",password:"Пароль",admin_login:"Войти в панель",applications:"ЗАЯВКИ КОМАНД",refresh:"Обновить",logout:"Выйти"
-},
-en:{
-nav_home:"Home",nav_tournament:"Tournament",nav_rules:"Rulebook",nav_teams:"Teams",nav_bracket:"Bracket",nav_results:"Results",nav_register:"Register",
-hero_eyebrow:"INDEPENDENT ESPORTS PLATFORM",hero_subtitle:"YOUR TEAM. YOUR BATTLE. YOUR VICTORY.",hero_copy:"A competitive Counter-Strike 2 platform. Build your roster, prove your skill and fight your way to the championship.",hero_cta:"Apply now",hero_more:"About tournament",
-section_overview:"OVERVIEW",tournament_title:"THE <em>VEXA</em> TOURNAMENT",tournament_intro:"Built on transparent rules, fair play and equal conditions for every participant.",stat_format:"Match format",stat_teams:"Planned number of teams",stat_system:"Double Elimination",stat_subs:"Maximum substitutes",
-feature_fair:"FAIR PLAY",feature_fair_desc:"Unified rules, violation control and a clear protest procedure.",feature_comp:"COMPETITION",feature_comp_desc:"Double Elimination format: two losses mean elimination.",feature_trans:"TRANSPARENCY",feature_trans_desc:"Published results, rulebook and administration decisions.",notice_label:"PROJECT STATUS",notice_text:"Registration and event dates will be announced after approval by the organizers. Stay tuned.",
-section_documents:"DOCUMENTS",rules_title:"OFFICIAL <em>RULEBOOK</em>",rules_intro:"The rules apply to all teams, players and representatives taking part in the competition.",rules_aside:"The full rulebook must be published and acknowledged by participants before matches begin.",rules_link:"Go to registration ↗",
-section_application:"APPLICATION",register_title:"TEAM <em>REGISTRATION</em>",register_intro:"Submit the application on behalf of your captain. Submission does not guarantee entry — the administration must approve the roster.",form_required:"FIELDS MARKED * ARE REQUIRED",team_name:"Team name *",captain:"Team captain *",contact:"Contact details *",steam:"Captain's Steam profile *",roster:"TEAM ROSTER",roster_hint:"5 starters + up to 2 substitutes",player1:"Player 1 — captain *",player2:"Player 2 *",player3:"Player 3 *",player4:"Player 4 *",player5:"Player 5 *",player6:"Substitute 1",player7:"Substitute 2",accept_rules:"I confirm that I have read the rulebook and agree to the application processing terms. *",send_application:"Submit application",form_note:"Never share Steam passwords or verification codes. Organizers will never ask for them.",
-section_participants:"PARTICIPANTS",teams_title:"TOURNAMENT <em>TEAMS</em>",teams_intro:"Teams will be published after applications have been reviewed and approved.",teams_empty:"ROSTERS NOT PUBLISHED YET",teams_empty_desc:"Approved teams will appear here.",
-section_competition:"COMPETITION",bracket_title:"TOURNAMENT <em>BRACKET</em>",bracket_intro:"The bracket will be published after registration closes and the draw is completed.",
-section_stats:"STATISTICS",results_title:"MATCH <em>RESULTS</em>",results_intro:"Official results and standings will be published once the competition begins.",results_empty:"NO MATCHES PLAYED YET",results_empty_desc:"Confirmed results will be published here.",
-organizers_title:"PROJECT <em>ORGANIZERS</em>",footer_text:"Independent Counter-Strike 2 tournament project.",footer_rights:"All project materials remain the property of their respective authors.",admin_title:"ADMIN <em>CONTROL PANEL</em>",admin_desc:"Authorized access for organizers Tati and werbygod only.",email:"Email address",password:"Password",admin_login:"Sign in",applications:"TEAM APPLICATIONS",refresh:"Refresh",logout:"Sign out"
-}};
+  ru: {
+    nav_home:"Главная", nav_tournament:"Турнир", nav_rules:"Регламент", nav_teams:"Команды", nav_bracket:"Сетка", nav_results:"Результаты", nav_register:"Регистрация",
+    hero_eyebrow:"НЕЗАВИСИМАЯ КИБЕРСПОРТИВНАЯ ПЛАТФОРМА", hero_subtitle:"ТВОЯ КОМАНДА. ТВОЯ БИТВА. ТВОЯ ПОБЕДА.", hero_copy:"Соревновательная площадка для Counter-Strike 2. Собери состав, докажи своё мастерство и пройди путь до чемпионского титула.", hero_cta:"Подать заявку", hero_more:"О турнире",
+    section_overview:"ОБЗОР", tournament_title:"ТУРНИР <em>VEXA</em>", tournament_intro:"Соревнование строится на прозрачных правилах, честной игре и равных условиях для каждого участника.", stat_format:"Формат матчей", stat_teams:"Планируемое число команд", stat_system:"Double Elimination", stat_subs:"Запасных игрока максимум",
+    feature_fair:"ЧЕСТНАЯ ИГРА", feature_fair_desc:"Единые правила, контроль нарушений и понятная система протестов.", feature_comp:"СОРЕВНОВАНИЕ", feature_comp_desc:"Турнирная система Double Elimination: два поражения — выбывание.", feature_trans:"ПРОЗРАЧНОСТЬ", feature_trans_desc:"Публикация результатов, регламента и решений администрации.", notice_label:"СТАТУС ПРОЕКТА", notice_text:"Регистрация и даты проведения будут объявлены после утверждения организаторами. Следите за обновлениями.",
+    section_documents:"ДОКУМЕНТЫ", rules_title:"ОФИЦИАЛЬНЫЙ <em>РЕГЛАМЕНТ</em>", rules_intro:"Правила обязательны для всех команд, игроков и представителей, участвующих в соревновании.", rules_aside:"Полная версия регламента должна быть опубликована и подтверждена участниками до начала матчей.", rules_expand_all:"Раскрыть все пункты", rules_collapse_all:"Свернуть все пункты", rules_link:"Перейти к регистрации ↗",
+    section_application:"ЗАЯВКА", register_title:"РЕГИСТРАЦИЯ <em>КОМАНДЫ</em>", register_intro:"Заполните заявку от имени капитана. Отправка формы не означает автоматического допуска — администрация должна подтвердить состав.", form_required:"ПОЛЯ, ОТМЕЧЕННЫЕ *, ОБЯЗАТЕЛЬНЫ", team_name:"Название команды *", captain:"Капитан команды *", contact:"Контакт для связи *", steam:"Steam-профиль капитана *", roster:"СОСТАВ КОМАНДЫ", roster_hint:"5 основных игроков + до 2 запасных", player1:"Игрок 1 — капитан *", player2:"Игрок 2 *", player3:"Игрок 3 *", player4:"Игрок 4 *", player5:"Игрок 5 *", player6:"Запасной 1", player7:"Запасной 2", accept_rules:"Подтверждаю, что ознакомился(ась) с регламентом и согласен(на) с правилами обработки заявки. *", send_application:"Отправить заявку", form_note:"Не отправляйте пароли Steam или коды подтверждения. Организаторы никогда их не запрашивают.",
+    section_participants:"УЧАСТНИКИ", teams_title:"КОМАНДЫ <em>ТУРНИРА</em>", teams_intro:"Список команд будет опубликован после проверки и подтверждения заявок.", teams_empty:"СОСТАВЫ ПОКА НЕ ОПУБЛИКОВАНЫ", teams_empty_desc:"Подтверждённые команды появятся здесь.",
+    section_competition:"СОРЕВНОВАНИЕ", bracket_title:"ТУРНИРНАЯ <em>СЕТКА</em>", bracket_intro:"Сетка будет опубликована после закрытия регистрации и жеребьёвки.",
+    section_stats:"СТАТИСТИКА", results_title:"РЕЗУЛЬТАТЫ <em>МАТЧЕЙ</em>", results_intro:"Официальные результаты и итоговые таблицы появятся после начала соревнования.", results_empty:"МАТЧИ ЕЩЁ НЕ ПРОВОДИЛИСЬ", results_empty_desc:"Здесь будут опубликованы подтверждённые результаты.",
+    organizers_title:"ОРГАНИЗАТОРЫ <em>ПРОЕКТА</em>", footer_text:"Независимый турнирный проект по Counter-Strike 2.", footer_rights:"Все права на материалы проекта принадлежат их авторам.", admin_title:"ПАНЕЛЬ <em>АДМИНИСТРАТОРА</em>", admin_desc:"Вход только для уполномоченных организаторов Tati и werbygod.", email:"Учётная запись организатора", password:"Пароль", admin_login:"Войти в панель", applications:"ЗАЯВКИ КОМАНД", refresh:"Обновить", logout:"Выйти"
+  },
+  en: {
+    nav_home:"Home", nav_tournament:"Tournament", nav_rules:"Rulebook", nav_teams:"Teams", nav_bracket:"Bracket", nav_results:"Results", nav_register:"Register",
+    hero_eyebrow:"INDEPENDENT ESPORTS PLATFORM", hero_subtitle:"YOUR TEAM. YOUR BATTLE. YOUR VICTORY.", hero_copy:"A competitive Counter-Strike 2 platform. Build your roster, prove your skill and fight your way to the championship.", hero_cta:"Apply now", hero_more:"About tournament",
+    section_overview:"OVERVIEW", tournament_title:"THE <em>VEXA</em> TOURNAMENT", tournament_intro:"Built on transparent rules, fair play and equal conditions for every participant.", stat_format:"Match format", stat_teams:"Planned number of teams", stat_system:"Double Elimination", stat_subs:"Maximum substitutes",
+    feature_fair:"FAIR PLAY", feature_fair_desc:"Unified rules, violation control and a clear protest procedure.", feature_comp:"COMPETITION", feature_comp_desc:"Double Elimination format: two losses mean elimination.", feature_trans:"TRANSPARENCY", feature_trans_desc:"Published results, rulebook and administration decisions.", notice_label:"PROJECT STATUS", notice_text:"Registration and event dates will be announced after approval by the organizers. Stay tuned.",
+    section_documents:"DOCUMENTS", rules_title:"OFFICIAL <em>RULEBOOK</em>", rules_intro:"The rules apply to all teams, players and representatives taking part in the competition.", rules_aside:"The full rulebook must be published and acknowledged by participants before matches begin.", rules_expand_all:"Expand all sections", rules_collapse_all:"Collapse all sections", rules_link:"Go to registration ↗",
+    section_application:"APPLICATION", register_title:"TEAM <em>REGISTRATION</em>", register_intro:"Submit the application on behalf of your captain. Submission does not guarantee entry — the administration must approve the roster.", form_required:"FIELDS MARKED * ARE REQUIRED", team_name:"Team name *", captain:"Team captain *", contact:"Contact details *", steam:"Captain's Steam profile *", roster:"TEAM ROSTER", roster_hint:"5 starters + up to 2 substitutes", player1:"Player 1 — captain *", player2:"Player 2 *", player3:"Player 3 *", player4:"Player 4 *", player5:"Player 5 *", player6:"Substitute 1", player7:"Substitute 2", accept_rules:"I confirm that I have read the rulebook and agree to the application processing terms. *", send_application:"Submit application", form_note:"Never share Steam passwords or verification codes. Organizers will never ask for them.",
+    section_participants:"PARTICIPANTS", teams_title:"TOURNAMENT <em>TEAMS</em>", teams_intro:"Teams will be published after applications have been reviewed and approved.", teams_empty:"ROSTERS NOT PUBLISHED YET", teams_empty_desc:"Approved teams will appear here.",
+    section_competition:"COMPETITION", bracket_title:"TOURNAMENT <em>BRACKET</em>", bracket_intro:"The bracket will be published after registration closes and the draw is completed.",
+    section_stats:"STATISTICS", results_title:"MATCH <em>RESULTS</em>", results_intro:"Official results and standings will be published once the competition begins.", results_empty:"NO MATCHES PLAYED YET", results_empty_desc:"Confirmed results will be published here.",
+    organizers_title:"PROJECT <em>ORGANIZERS</em>", footer_text:"Independent Counter-Strike 2 tournament project.", footer_rights:"All project materials remain the property of their respective authors.", admin_title:"ADMIN <em>CONTROL PANEL</em>", admin_desc:"Authorized access for organizers Tati and werbygod only.", email:"Organizer account email", password:"Password", admin_login:"Sign in", applications:"TEAM APPLICATIONS", refresh:"Refresh", logout:"Sign out"
+  }
+};
+
 const rules = [
-["01","Общие положения","General provisions"],["02","Регистрация команд","Team registration"],["03","Формат турнира","Tournament format"],["04","Правила проведения матчей","Match rules"],["05","Составы и замены игроков","Rosters and substitutions"],["06","Запрещённые действия","Prohibited conduct"],["07","Технические проблемы и отключения","Technical issues and disconnects"],["08","Система наказаний","Disciplinary system"],["09","Протесты и спорные ситуации","Protests and disputes"],["10","Призовой фонд","Prize pool"],["11","Заключительные положения","Final provisions"],["12","Выбор карт и процедура Veto","Map veto procedure"],["13","Трансляции и доказательства","Broadcasts and evidence"],["14","Технические игровые условия","Technical match conditions"],["15","Порядок рассмотрения нарушений","Violation review procedure"],["16","Признание регламента участниками","Participant acknowledgment"]
+  ["01","Общие положения","General provisions","Регламент устанавливает единые правила участия в турнирах VEXA ESPORTS по Counter-Strike 2. Организаторы оставляют за собой право уточнять детали до старта матчей.","These rules govern participation in VEXA ESPORTS Counter-Strike 2 tournaments. Organizers may clarify details prior to match start."],
+  ["02","Регистрация команд","Team registration","Заявку подаёт капитан с указанием контактов и Steam-профиля. Допуск подтверждается администрацией после проверки состава.","Applications must be submitted by the team captain with contact details and a Steam profile. Approval is granted after roster review."],
+  ["03","Формат турнира","Tournament format","Соревнование проходит по системе Double Elimination (5v5). Формат серий (BO1/BO3/финал) публикуется в анонсе турнира.","The event uses a 5v5 Double Elimination format. Series lengths (BO1/BO3/finals) are announced prior to kickoff."],
+  ["04","Правила проведения матчей","Match rules","Команды обязаны зайти на сервер вовремя и соблюдать команды судей. Самовольный выход из матча засчитывается как техническое поражение.","Teams must join on time and follow referee instructions. Unapproved forfeits count as default losses."],
+  ["05","Составы и замены игроков","Rosters and substitutions","В заявке — 5 основных игроков и до 2 запасных. Любые замены согласуются с администрацией до начала серии.","Rosters include 5 starters and up to 2 substitutes. Substitutions require admin approval before the series starts."],
+  ["06","Запрещённые действия","Prohibited conduct","Запрещены читы, багоюз, токсичное поведение, подставные матчи и передача аккаунтов.","Cheating, exploiting bugs, toxic behavior, match-fixing, and account sharing are strictly prohibited."],
+  ["07","Технические проблемы и отключения","Technical issues and disconnects","При сбое сервера или вылете игрока судья фиксирует паузу и решает вопрос о продолжении или переигровке раунда.","In case of server issues or disconnects, referees call a pause and decide whether to resume or replay the round."],
+  ["08","Система наказаний","Disciplinary system","Наказания включают предупреждение, техническое поражение на карте/матче или дисквалификацию команды.","Sanctions range from warnings and map/match forfeits to full tournament disqualification."],
+  ["09","Протесты и спорные ситуации","Protests and disputes","Протесты подаются капитаном сразу после спорного эпизода с доказательствами. Решение администрации является окончательным.","Protests must be filed by the captain promptly with evidence. Admin decisions are final."],
+  ["10","Призовой фонд","Prize pool","Размер призового фонда, порядок выплат и сроки указываются в карточке конкретного турнира.","Prize pool amounts, payout methods, and timelines are specified on each tournament listing."],
+  ["11","Заключительные положения","Final provisions","Вопросы, не описанные напрямую в регламенте, решаются организаторами Tati и werbygod.","Matters not explicitly covered in the rulebook are resolved by organizers Tati and werbygod."],
+  ["12","Выбор карт и процедура Veto","Map veto procedure","Выбор карт проходит по утверждённому пулу CS2 и порядку пиков/банов до старта матча.","Map selection follows the approved CS2 map pool and veto order before the match begins."],
+  ["13","Трансляции и доказательства","Broadcasts and evidence","Организаторы вправе вести трансляцию матчей и запрашивать демозаписи или скриншоты спорных моментов.","Organizers may broadcast matches and request demos or screenshots for disputed rounds."],
+  ["14","Технические игровые условия","Technical match conditions","Игроки отвечают за стабильность соединения, корректный античит (если требуется) и настройки клиента.","Players are responsible for connection stability, required anti-cheat clients, and game settings."],
+  ["15","Порядок рассмотрения нарушений","Violation review procedure","Жалобы проверяются судьями по логам и видеоматериалам; при необходимости команда вызывается на разбор.","Reports are reviewed against logs and recordings; captains may be asked to clarify details."],
+  ["16","Признание регламента участниками","Participant acknowledgment","Отмечая чекбокс при регистрации, команда подтверждает согласие с текущим регламентом.","Checking the registration box confirms that the team accepts the current rulebook."],
 ];
-let currentLang="ru";
-function applyLanguage(lang){
- currentLang=lang;document.documentElement.lang=lang;
- document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key])el.innerHTML=translations[lang][key]});
- document.getElementById("langSwitch").textContent=lang==="ru"?"EN":"RU";
- renderRules();localStorage.setItem("vexa-lang",lang);
+
+let currentLang = "ru";
+const openRuleCodes = new Set();
+
+function applyLanguage(lang) {
+  currentLang = lang;
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.dataset.i18n;
+    if (translations[lang][key]) el.innerHTML = translations[lang][key];
+  });
+  document.getElementById("langSwitch").textContent = lang === "ru" ? "EN" : "RU";
+  renderRules();
+  syncToggleAllRulesLabel();
+  localStorage.setItem("vexa-lang", lang);
 }
-function renderRules(){
- const list=document.getElementById("rulesList");
- list.innerHTML=rules.map((r)=>`<div class="rule-item"><span>${r[0]}</span><b>${currentLang==="ru"?r[1]:r[2]}</b></div>`).join("");
+
+function syncToggleAllRulesLabel() {
+  const btn = document.getElementById("toggleAllRules");
+  if (!btn) return;
+  const allOpen = rules.every(r => openRuleCodes.has(r[0]));
+  btn.textContent = allOpen
+    ? translations[currentLang].rules_collapse_all
+    : translations[currentLang].rules_expand_all;
 }
-function toast(message){const t=document.getElementById("toast");t.textContent=message;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),4200)}
-document.addEventListener("DOMContentLoaded",()=>{
- document.getElementById("year").textContent=new Date().getFullYear();
- applyLanguage(localStorage.getItem("vexa-lang")||"ru");
- document.getElementById("langSwitch").addEventListener("click",()=>applyLanguage(currentLang==="ru"?"en":"ru"));
- document.getElementById("mobileMenu").addEventListener("click",()=>document.getElementById("mainNav").classList.toggle("open"));
- document.querySelectorAll(".main-nav a").forEach(a=>a.addEventListener("click",()=>document.getElementById("mainNav").classList.remove("open")));
- document.getElementById("registrationForm").addEventListener("submit",async e=>{
-   e.preventDefault();const form=e.currentTarget;const status=document.getElementById("formStatus");const data=Object.fromEntries(new FormData(form).entries());
-   if(!data.accept_rules){status.textContent=currentLang==="ru"?"Необходимо подтвердить согласие с регламентом.":"You must acknowledge the rulebook.";return}
-   delete data.accept_rules;data.status="pending";
-   if(!db){status.textContent=currentLang==="ru"?"Форма подготовлена, но приём заявок ещё не подключён. Организатору нужно настроить базу данных Supabase.":"The form is ready, but submissions are not connected yet. The organizer must configure the Supabase database.";return}
-   const {error}=await db.from("applications").insert(data);
-   status.textContent=error?(currentLang==="ru"?"Не удалось отправить заявку. Проверьте подключение и попробуйте позже.":"Could not submit the application. Check the connection and try again."):(currentLang==="ru"?"Заявка отправлена. Ожидайте подтверждения администрации.":"Application submitted. Please wait for admin approval.");
-   if(!error)form.reset();
- });
- document.getElementById("loginForm").addEventListener("submit",async e=>{
-   e.preventDefault();const status=document.getElementById("loginStatus");
-   if(!db){status.textContent=currentLang==="ru"?"Панель пока не подключена. Сначала настройте Supabase по инструкции в README.":"Admin panel is not connected. Configure Supabase using README first.";return}
-   const fd=new FormData(e.currentTarget);const {error}=await db.auth.signInWithPassword({email:fd.get("email"),password:fd.get("password")});
-   if(error){status.textContent=currentLang==="ru"?"Ошибка входа. Проверьте данные.":"Sign-in failed. Check your credentials.";return}
-   status.textContent="";await loadApplications();document.getElementById("adminDashboard").hidden=false;
- });
- document.getElementById("refreshApplications").addEventListener("click",loadApplications);
- document.getElementById("logoutButton").addEventListener("click",async()=>{if(db)await db.auth.signOut();document.getElementById("adminDashboard").hidden=true;});
+
+function renderRules() {
+  const list = document.getElementById("rulesList");
+  list.innerHTML = rules.map(r => {
+    const code = r[0];
+    const title = currentLang === "ru" ? r[1] : r[2];
+    const body = currentLang === "ru" ? r[3] : r[4];
+    const isOpen = openRuleCodes.has(code);
+    const panelId = `rule-panel-${code}`;
+    return `
+      <div class="rule-item ${isOpen ? "open" : ""}">
+        <button class="rule-trigger" type="button" aria-expanded="${isOpen}" aria-controls="${panelId}" data-rule="${code}">
+          <span>${escapeHtml(code)}</span>
+          <b>${escapeHtml(title)}</b>
+          <span class="rule-chevron" aria-hidden="true">+</span>
+        </button>
+        <div class="rule-panel" id="${panelId}" ${isOpen ? "" : "hidden"}>
+          <p>${escapeHtml(body)}</p>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  list.querySelectorAll(".rule-trigger").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const code = btn.dataset.rule;
+      if (openRuleCodes.has(code)) openRuleCodes.delete(code);
+      else openRuleCodes.add(code);
+      renderRules();
+      syncToggleAllRulesLabel();
+    });
+  });
+}
+
+function toast(message) {
+  const t = document.getElementById("toast");
+  t.textContent = message;
+  t.classList.add("show");
+  clearTimeout(toast._timer);
+  toast._timer = setTimeout(() => t.classList.remove("show"), 4200);
+}
+
+function isValidSteamUrl(value) {
+  try {
+    const url = new URL(value.trim());
+    return url.protocol === "https:" || url.protocol === "http:";
+  } catch {
+    return false;
+  }
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  document.getElementById("year").textContent = new Date().getFullYear();
+  applyLanguage(localStorage.getItem("vexa-lang") || "ru");
+
+  const menuBtn = document.getElementById("mobileMenu");
+  const nav = document.getElementById("mainNav");
+  menuBtn.addEventListener("click", () => {
+    const isOpen = nav.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", String(isOpen));
+  });
+  nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+    nav.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+  }));
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && nav.classList.contains("open")) {
+      nav.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  document.getElementById("langSwitch").addEventListener("click", () => {
+    applyLanguage(currentLang === "ru" ? "en" : "ru");
+  });
+
+  document.getElementById("toggleAllRules").addEventListener("click", () => {
+    const allOpen = rules.every(r => openRuleCodes.has(r[0]));
+    openRuleCodes.clear();
+    if (!allOpen) rules.forEach(r => openRuleCodes.add(r[0]));
+    renderRules();
+    syncToggleAllRulesLabel();
+  });
+
+  document.getElementById("registrationForm").addEventListener("submit", async e => {
+    e.preventDefault();
+    const form = e.currentTarget;
+    const status = document.getElementById("formStatus");
+    const data = Object.fromEntries(new FormData(form).entries());
+
+    if (!data.accept_rules) {
+      status.textContent = currentLang === "ru" ? "Необходимо подтвердить согласие с регламентом." : "You must acknowledge the rulebook.";
+      return;
+    }
+    if (!isValidSteamUrl(data.steam_url || "")) {
+      status.textContent = currentLang === "ru" ? "Укажите корректную ссылку на Steam-профиль (https://...)." : "Please enter a valid Steam profile URL (https://...).";
+      return;
+    }
+    delete data.accept_rules;
+    data.status = "pending";
+
+    if (!db) {
+      status.textContent = currentLang === "ru" ? "Форма подготовлена, но приём заявок ещё не подключён. Организатору нужно настроить базу данных Supabase." : "The form is ready, but submissions are not connected yet. The organizer must configure the Supabase database.";
+      return;
+    }
+    const { error } = await db.from("applications").insert(data);
+    status.textContent = error
+      ? (currentLang === "ru" ? "Не удалось отправить заявку. Проверьте подключение и попробуйте позже." : "Could not submit the application. Check the connection and try again.")
+      : (currentLang === "ru" ? "Заявка отправлена. Ожидайте подтверждения администрации." : "Application submitted. Please wait for admin approval.");
+    if (!error) form.reset();
+  });
+
+  document.getElementById("loginForm").addEventListener("submit", async e => {
+    e.preventDefault();
+    const status = document.getElementById("loginStatus");
+    if (!db) {
+      status.textContent = currentLang === "ru" ? "Панель пока не подключена. Сначала настройте Supabase по инструкции в README." : "Admin panel is not connected. Configure Supabase using README first.";
+      return;
+    }
+    const fd = new FormData(e.currentTarget);
+    const { error } = await db.auth.signInWithPassword({ email: fd.get("email"), password: fd.get("password") });
+    if (error) {
+      status.textContent = currentLang === "ru" ? "Ошибка входа. Проверьте данные." : "Sign-in failed. Check your credentials.";
+      return;
+    }
+    status.textContent = "";
+    await loadApplications();
+    document.getElementById("adminDashboard").hidden = false;
+  });
+
+  document.getElementById("refreshApplications").addEventListener("click", loadApplications);
+  document.getElementById("logoutButton").addEventListener("click", async () => {
+    if (db) await db.auth.signOut();
+    document.getElementById("adminDashboard").hidden = true;
+  });
 });
-async function loadApplications(){
- if(!db)return;const box=document.getElementById("applicationsList");box.innerHTML="<p>Loading...</p>";
- const {data,error}=await db.from("applications").select("*").order("created_at",{ascending:false});
- if(error){box.innerHTML="<p>Нет доступа. Убедитесь, что пользователь добавлен в список администраторов Supabase.</p>";return}
- box.innerHTML=data.length?data.map(a=>`<article class="application-row"><h3>${escapeHtml(a.team_name)}</h3><p>Капитан: ${escapeHtml(a.captain)} · Контакт: ${escapeHtml(a.contact)}</p><p>Steam: ${escapeHtml(a.steam_url||"—")}</p><p>Состав: ${[a.player1,a.player2,a.player3,a.player4,a.player5,a.player6,a.player7].filter(Boolean).map(escapeHtml).join(", ")}</p><p>Статус: <select data-id="${a.id}" class="status-select"><option value="pending" ${a.status==="pending"?"selected":""}>На рассмотрении</option><option value="approved" ${a.status==="approved"?"selected":""}>Одобрена</option><option value="rejected" ${a.status==="rejected"?"selected":""}>Отклонена</option></select></p></article>`).join(""):"<p>Заявок пока нет.</p>";
- box.querySelectorAll(".status-select").forEach(sel=>sel.addEventListener("change",async()=>{const {error}=await db.from("applications").update({status:sel.value}).eq("id",sel.dataset.id);if(error)toast("Не удалось изменить статус");else toast("Статус обновлён");}));
+
+async function loadApplications() {
+  if (!db) return;
+  const box = document.getElementById("applicationsList");
+  box.innerHTML = "<p>Loading...</p>";
+  const { data, error } = await db.from("applications").select("*").order("created_at", { ascending: false });
+  if (error) {
+    box.innerHTML = "<p>Нет доступа. Убедитесь, что пользователь добавлен в список администраторов Supabase.</p>";
+    return;
+  }
+  box.innerHTML = data.length
+    ? data.map(a => `<article class="application-row"><h3>${escapeHtml(a.team_name)}</h3><p>Капитан: ${escapeHtml(a.captain)} · Контакт: ${escapeHtml(a.contact)}</p><p>Steam: ${escapeHtml(a.steam_url || "—")}</p><p>Состав: ${[a.player1, a.player2, a.player3, a.player4, a.player5, a.player6, a.player7].filter(Boolean).map(escapeHtml).join(", ")}</p><p>Статус: <select data-id="${a.id}" class="status-select"><option value="pending" ${a.status === "pending" ? "selected" : ""}>На рассмотрении</option><option value="approved" ${a.status === "approved" ? "selected" : ""}>Одобрена</option><option value="rejected" ${a.status === "rejected" ? "selected" : ""}>Отклонена</option></select></p></article>`).join("")
+    : "<p>Заявок пока нет.</p>";
+  box.querySelectorAll(".status-select").forEach(sel => sel.addEventListener("change", async () => {
+    const { error } = await db.from("applications").update({ status: sel.value }).eq("id", sel.dataset.id);
+    if (error) toast("Не удалось изменить статус");
+    else toast("Статус обновлён");
+  }));
 }
-function escapeHtml(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+
+function escapeHtml(v) {
+  return String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&", "<": "<", ">": ">", '"': """, "'": "'" }[c]));
+}
