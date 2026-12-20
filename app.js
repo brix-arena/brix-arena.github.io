@@ -1,5 +1,5 @@
 const SUPABASE_URL = "https://luohioogpolbydvvuyls.supabase.co"; // Вставьте URL проекта Supabase
-const SUPABASE_ANON_KEY = "sb_publishable_bJBJPpYVmfzTnVonnrDpwQ__-rfyLXX"; // Вставьте anon/public key проекта Supabase
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx1b2hpb29ncG9sYnlkdnZ1eWxzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc3ODQ3NzIsImV4cCI6MjExMzM2MDc3Mn0.W8Vj6SmW0O9ig_DY-b8inVDqOi0fPxOHW-u60BcLlc8"; // Вставьте anon/public key проекта Supabase
 let db = null;
 if (window.supabase && SUPABASE_URL && SUPABASE_ANON_KEY) {
   db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
