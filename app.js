@@ -48,7 +48,7 @@ const rules = [
   ["13","Трансляции и доказательства","Broadcasts and evidence","Организаторы вправе вести трансляцию матчей и запрашивать демозаписи или скриншоты спорных моментов.","Organizers may broadcast matches and request demos or screenshots for disputed rounds."],
   ["14","Технические игровые условия","Technical match conditions","Игроки отвечают за стабильность соединения, корректный античит (если требуется) и настройки клиента.","Players are responsible for connection stability, required anti-cheat clients, and game settings."],
   ["15","Порядок рассмотрения нарушений","Violation review procedure","Жалобы проверяются судьями по логам и видеоматериалам; при необходимости команда вызывается на разбор.","Reports are reviewed against logs and recordings; captains may be asked to clarify details."],
-  ["16","Признание регламента участниками","Participant acknowledgment","Отмечая чекбокс при регистрации, команда подтверждает согласие с текущим регламентом.","Checking the registration box confirms that the team accepts the current rulebook."],
+  ["16","Признание регламента участниками","Participant acknowledgment","Отмечая чекбокс при регистрации, команда подтверждает согласие с текущим регламентом.","Checking the registration box confirms that the team accepts the current rulebook."]
 ];
 
 let currentLang = "ru";
@@ -232,5 +232,5 @@ async function loadApplications() {
 }
 
 function escapeHtml(v) {
-  return String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&", "<": "<", ">": ">", '"': """, "'": "'" }[c]));
+  return String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
