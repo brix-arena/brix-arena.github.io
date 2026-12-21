@@ -229,6 +229,17 @@ async function loadApplications() {
     if (error) toast("Не удалось изменить статус");
     else toast("Статус обновлён");
   }));
+  box.querySelectorAll(".delete-app-btn").forEach(btn => btn.addEventListener("click", async () => {
+    if (!confirm("Точно удалить эту анкету? Отменить будет нельзя.")) return;
+    const { error } = await db.from("applications").delete().eq("id", btn.dataset.id);
+    if (error) {
+      toast("Не удалось удалить анкету");
+      return;
+    }
+    toast("Анкета удалена");
+    await loadApplications();
+    if (typeof loadApprovedTeams === "function") loadApprovedTeams();
+  }));
 }
 
 function escapeHtml(v) {
