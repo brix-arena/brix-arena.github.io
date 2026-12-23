@@ -79,15 +79,24 @@ let currentLang = "ru";
 const openRuleCodes = new Set();
 
 function applyLanguage(lang) {
+  if (!translations[lang]) lang = "ru";
   currentLang = lang;
   document.documentElement.lang = lang;
-  document.querySelectorAll("[data-i18n]").forEach(el => {
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.dataset.i18n;
     if (translations[lang][key]) el.innerHTML = translations[lang][key];
   });
-  document.getElementById("langSwitch").textContent = lang === "ru" ? "EN" : "RU";
-  renderRules();
-  syncToggleAllRulesLabel();
+
+  const label = document.getElementById("currentLangLabel");
+  if (label) label.textContent = lang.toUpperCase();
+
+  document.querySelectorAll("#langMenu [data-lang]").forEach((btn) => {
+    btn.classList.toggle("active", btn.dataset.lang === lang);
+  });
+
+  if (typeof renderRules === "function") renderRules();
+  if (typeof syncToggleAllRulesLabel === "function") syncToggleAllRulesLabel();
   localStorage.setItem("BRIX ARENA-lang", lang);
 }
 
