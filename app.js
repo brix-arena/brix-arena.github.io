@@ -99,6 +99,33 @@ function applyLanguage(lang) {
   if (typeof syncToggleAllRulesLabel === "function") syncToggleAllRulesLabel();
   localStorage.setItem("BRIX ARENA-lang", lang);
 }
+const langDropdown = document.getElementById("langDropdown");
+const langToggle = document.getElementById("langToggle");
+
+if (langToggle && langDropdown) {
+  langToggle.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const isOpen = langDropdown.classList.toggle("open");
+    langToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  document.querySelectorAll("#langMenu [data-lang]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      applyLanguage(btn.dataset.lang);
+      langDropdown.classList.remove("open");
+      langToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!langDropdown.contains(e.target)) {
+      langDropdown.classList.remove("open");
+      langToggle.setAttribute("aria-expanded", "false");
+    }
+  });
+}
+
+applyLanguage(localStorage.getItem("BRIX ARENA-lang") || "ru");
 
 function syncToggleAllRulesLabel() {
   const btn = document.getElementById("toggleAllRules");
