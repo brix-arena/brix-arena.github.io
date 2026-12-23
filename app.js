@@ -308,9 +308,9 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   document.getElementById("toggleAllRules").addEventListener("click", () => {
-    const allOpen = rules.every(r => openRuleCodes.has(r[0]));
-    openRuleCodes.clear();
-    if (!allOpen) rules.forEach(r => openRuleCodes.add(r[0]));
+    const allOpen = rules.every(r => openRuleCodes.has(r.code));
+openRuleCodes.clear();
+if (!allOpen) rules.forEach(r => openRuleCodes.add(r.code));
     renderRules();
     syncToggleAllRulesLabel();
   });
