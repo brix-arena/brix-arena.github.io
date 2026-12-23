@@ -350,3 +350,4 @@ async function loadApprovedTeams() {
 document.addEventListener('DOMContentLoaded', () => {
   loadApprovedTeams();
 });
+applyLanguage(localStorage.getItem("BRIX ARENA-lang") || "ru");
