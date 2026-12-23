@@ -57,22 +57,118 @@ const translations = {
 };
 
 const rules = [
-  ["01","Общие положения","General provisions","Регламент устанавливает единые правила участия в турнирах BRIX ARENA ESPORTS по Counter-Strike 2. Организаторы оставляют за собой право уточнять детали до старта матчей.","These rules govern participation in BRIX ARENA ESPORTS Counter-Strike 2 tournaments. Organizers may clarify details prior to match start."],
-  ["02","Регистрация команд","Team registration","Заявку подаёт капитан с указанием контактов и Steam-профиля. Допуск подтверждается администрацией после проверки состава.","Applications must be submitted by the team captain with contact details and a Steam profile. Approval is granted after roster review."],
-  ["03","Формат турнира","Tournament format","Соревнование проходит по системе Double Elimination (5v5). Формат серий (BO1/BO3/финал) публикуется в анонсе турнира.","The event uses a 5v5 Double Elimination format. Series lengths (BO1/BO3/finals) are announced prior to kickoff."],
-  ["04","Правила проведения матчей","Match rules","Команды обязаны зайти на сервер вовремя и соблюдать команды судей. Самовольный выход из матча засчитывается как техническое поражение.","Teams must join on time and follow referee instructions. Unapproved forfeits count as default losses."],
-  ["05","Составы и замены игроков","Rosters and substitutions","В заявке — 5 основных игроков и до 2 запасных. Любые замены согласуются с администрацией до начала серии.","Rosters include 5 starters and up to 2 substitutes. Substitutions require admin approval before the series starts."],
-  ["06","Запрещённые действия","Prohibited conduct","Запрещены читы, багоюз, токсичное поведение, подставные матчи и передача аккаунтов.","Cheating, exploiting bugs, toxic behavior, match-fixing, and account sharing are strictly prohibited."],
-  ["07","Технические проблемы и отключения","Technical issues and disconnects","При сбое сервера или вылете игрока судья фиксирует паузу и решает вопрос о продолжении или переигровке раунда.","In case of server issues or disconnects, referees call a pause and decide whether to resume or replay the round."],
-  ["08","Система наказаний","Disciplinary system","Наказания включают предупреждение, техническое поражение на карте/матче или дисквалификацию команды.","Sanctions range from warnings and map/match forfeits to full tournament disqualification."],
-  ["09","Протесты и спорные ситуации","Protests and disputes","Протесты подаются капитаном сразу после спорного эпизода с доказательствами. Решение администрации является окончательным.","Protests must be filed by the captain promptly with evidence. Admin decisions are final."],
-  ["10","Призовой фонд","Prize pool","Размер призового фонда, порядок выплат и сроки указываются в карточке конкретного турнира.","Prize pool amounts, payout methods, and timelines are specified on each tournament listing."],
-  ["11","Заключительные положения","Final provisions","Вопросы, не описанные напрямую в регламенте, решаются организаторами Tati и werbygod.","Matters not explicitly covered in the rulebook are resolved by organizers Tati and werbygod."],
-  ["12","Выбор карт и процедура Veto","Map veto procedure","Выбор карт проходит по утверждённому пулу CS2 и порядку пиков/банов до старта матча.","Map selection follows the approved CS2 map pool and veto order before the match begins."],
-  ["13","Трансляции и доказательства","Broadcasts and evidence","Организаторы вправе вести трансляцию матчей и запрашивать демозаписи или скриншоты спорных моментов.","Organizers may broadcast matches and request demos or screenshots for disputed rounds."],
-  ["14","Технические игровые условия","Technical match conditions","Игроки отвечают за стабильность соединения, корректный античит (если требуется) и настройки клиента.","Players are responsible for connection stability, required anti-cheat clients, and game settings."],
-  ["15","Порядок рассмотрения нарушений","Violation review procedure","Жалобы проверяются судьями по логам и видеоматериалам; при необходимости команда вызывается на разбор.","Reports are reviewed against logs and recordings; captains may be asked to clarify details."],
-  ["16","Признание регламента участниками","Participant acknowledgment","Отмечая чекбокс при регистрации, команда подтверждает согласие с текущим регламентом.","Checking the registration box confirms that the team accepts the current rulebook."]
+  {
+    code: "01",
+    ru: ["Общие положения", "Регламент устанавливает единые правила участия в турнирах BRIX ARENA ESPORTS по Counter-Strike 2. Организаторы оставляют за собой право уточнять детали до старта матчей."],
+    en: ["General provisions", "These rules govern participation in BRIX ARENA ESPORTS Counter-Strike 2 tournaments. Organizers may clarify details prior to match start."],
+    uk: ["Загальні положення", "Регламент встановлює єдині правила участі в турнірах BRIX ARENA ESPORTS з Counter-Strike 2. Організатори залишають за собою право уточнювати деталі до старту матчів."],
+    pl: ["Postanowienia ogólne", "Regulamin określa jednolite zasady udziału w turniejach BRIX ARENA ESPORTS w Counter-Strike 2. Organizatorzy mogą doprecyzować szczegóły przed startem meczów."]
+  },
+  {
+    code: "02",
+    ru: ["Регистрация команд", "Заявку подаёт капитан с указанием контактов и Steam-профиля. Допуск подтверждается администрацией после проверки состава."],
+    en: ["Team registration", "Applications must be submitted by the team captain with contact details and a Steam profile. Approval is granted after roster review."],
+    uk: ["Реєстрація команд", "Заявку подає капітан із зазначенням контактів і Steam-профілю. Допуск підтверджується адміністрацією після перевірки складу."],
+    pl: ["Rejestracja drużyn", "Zgłoszenie składa kapitan, podając dane kontaktowe i profil Steam. Udział potwierdza administracja po weryfikacji składu."]
+  },
+  {
+    code: "03",
+    ru: ["Формат турнира", "Соревнование проходит по системе Double Elimination (5v5). Формат серий (BO1/BO3/финал) публикуется в анонсе турнира."],
+    en: ["Tournament format", "The event uses a 5v5 Double Elimination format. Series lengths (BO1/BO3/finals) are announced prior to kickoff."],
+    uk: ["Формат турніру", "Змагання проходять за системою Double Elimination (5v5). Формат серій (BO1/BO3/фінал) публікується в анонсі турніру."],
+    pl: ["Format turnieju", "Turniej rozgrywany jest w systemie Double Elimination (5v5). Długość serii (BO1/BO3/finał) ogłaszana jest przed startem."]
+  },
+  {
+    code: "04",
+    ru: ["Правила проведения матчей", "Команды обязаны зайти на сервер вовремя и соблюдать команды судей. Самовольный выход из матча засчитывается как техническое поражение."],
+    en: ["Match rules", "Teams must join on time and follow referee instructions. Unapproved forfeits count as default losses."],
+    uk: ["Правила проведення матчів", "Команди зобов'язані зайти на сервер вчасно та виконувати вказівки суддів. Самовільний вихід із матчу зараховується як технічна поразка."],
+    pl: ["Zasady meczów", "Drużyny muszą wejść na serwer na czas i stosować się do poleceń sędziów. Samowolne opuszczenie meczu oznacza walkower."]
+  },
+  {
+    code: "05",
+    ru: ["Составы и замены игроков", "В заявке — 5 основных игроков и до 2 запасных. Любые замены согласуются с администрацией до начала серии."],
+    en: ["Rosters and substitutions", "Rosters include 5 starters and up to 2 substitutes. Substitutions require admin approval before the series starts."],
+    uk: ["Склади та заміни гравців", "У заявці — 5 основних гравців і до 2 запасних. Будь-які заміни узгоджуються з адміністрацією до початку серії."],
+    pl: ["Składy i zmiany", "Skład obejmuje 5 graczy podstawowych i do 2 rezerwowych. Zmiany wymagają zgody administracji przed rozpoczęciem serii."]
+  },
+  {
+    code: "06",
+    ru: ["Запрещённые действия", "Запрещены читы, багоюз, токсичное поведение, подставные матчи и передача аккаунтов."],
+    en: ["Prohibited conduct", "Cheating, exploiting bugs, toxic behavior, match-fixing, and account sharing are strictly prohibited."],
+    uk: ["Заборонені дії", "Заборонені чити, багоюз, токсична поведінка, договірні матчі та передача акаунтів."],
+    pl: ["Zachowania zakazane", "Oszukiwanie, wykorzystywanie błędów, toksyczne zachowanie, ustawianie meczów i udostępnianie kont są surowo zabronione."]
+  },
+  {
+    code: "07",
+    ru: ["Технические проблемы и отключения", "При сбое сервера или вылете игрока судья фиксирует паузу и решает вопрос о продолжении или переигровке раунда."],
+    en: ["Technical issues and disconnects", "In case of server issues or disconnects, referees call a pause and decide whether to resume or replay the round."],
+    uk: ["Технічні проблеми та відключення", "У разі збою сервера або вильоту гравця суддя фіксує паузу та вирішує, чи продовжувати, чи перегравати раунд."],
+    pl: ["Problemy techniczne i rozłączenia", "W razie awarii serwera lub rozłączenia gracza sędzia zarządza pauzę i decyduje o wznowieniu lub powtórzeniu rundy."]
+  },
+  {
+    code: "08",
+    ru: ["Система наказаний", "Наказания включают предупреждение, техническое поражение на карте/матче или дисквалификацию команды."],
+    en: ["Disciplinary system", "Sanctions range from warnings and map/match forfeits to full tournament disqualification."],
+    uk: ["Система покарань", "Покарання включають попередження, технічну поразку на карті/матчі або дискваліфікацію команди."],
+    pl: ["System kar", "Kary obejmują ostrzeżenia, walkower za mapę/mecz aż po dyskwalifikację z turnieju."]
+  },
+  {
+    code: "09",
+    ru: ["Протесты и спорные ситуации", "Протесты подаются капитаном сразу после спорного эпизода с доказательствами. Решение администрации является окончательным."],
+    en: ["Protests and disputes", "Protests must be filed by the captain promptly with evidence. Admin decisions are final."],
+    uk: ["Протести та спірні ситуації", "Протести подаються капітаном одразу після спірного епізоду з доказами. Рішення адміністрації є остаточним."],
+    pl: ["Protesty i spory", "Protesty musi zgłosić kapitan niezwłocznie wraz z dowodami. Decyzje administracji są ostateczne."]
+  },
+  {
+    code: "10",
+    ru: ["Призовой фонд", "Размер призового фонда, порядок выплат и сроки указываются в карточке конкретного турнира."],
+    en: ["Prize pool", "Prize pool amounts, payout methods, and timelines are specified on each tournament listing."],
+    uk: ["Призовий фонд", "Розмір призового фонду, порядок виплат і строки зазначаються в картці конкретного турніру."],
+    pl: ["Pula nagród", "Wysokość puli nagród, metody wypłat i terminy są określone w opisie konkretnego turnieju."]
+  },
+  {
+    code: "11",
+    ru: ["Заключительные положения", "Вопросы, не описанные напрямую в регламенте, решаются организаторами Tati и werbygod."],
+    en: ["Final provisions", "Matters not explicitly covered in the rulebook are resolved by organizers Tati and werbygod."],
+    uk: ["Прикінцеві положення", "Питання, не описані безпосередньо в регламенті, вирішуються організаторами Tati та werbygod."],
+    pl: ["Postanowienia końcowe", "Kwestie nieujęte bezpośrednio w regulaminie rozstrzygają organizatorzy Tati i werbygod."]
+  },
+  {
+    code: "12",
+    ru: ["Выбор карт и процедура Veto", "Выбор карт проходит по утверждённому пулу CS2 и порядку пиков/банов до старта матча."],
+    en: ["Map veto procedure", "Map selection follows the approved CS2 map pool and veto order before the match begins."],
+    uk: ["Вибір карт і процедура Veto", "Вибір карт відбувається за затвердженим пулом CS2 і порядком піків/банів до старту матчу."],
+    pl: ["Wybór map i procedura Veto", "Wybór map odbywa się według zatwierdzonej puli CS2 i kolejności pick/ban przed meczem."]
+  },
+  {
+    code: "13",
+    ru: ["Трансляции и доказательства", "Организаторы вправе вести трансляцию матчей и запрашивать демозаписи или скриншоты спорных моментов."],
+    en: ["Broadcasts and evidence", "Organizers may broadcast matches and request demos or screenshots for disputed rounds."],
+    uk: ["Трансляції та докази", "Організатори мають право вести трансляцію матчів і запитувати демозаписи або скріншоти спірних моментів."],
+    pl: ["Transmisje i dowody", "Organizatorzy mogą transmitować mecze oraz żądać demek lub zrzutów ekranu ze spornych rund."]
+  },
+  {
+    code: "14",
+    ru: ["Технические игровые условия", "Игроки отвечают за стабильность соединения, корректный античит (если требуется) и настройки клиента."],
+    en: ["Technical match conditions", "Players are responsible for connection stability, required anti-cheat clients, and game settings."],
+    uk: ["Технічні ігрові умови", "Гравці відповідають за стабільність з'єднання, коректний античит (якщо потрібно) і налаштування клієнта."],
+    pl: ["Warunki techniczne gry", "Zawodnicy odpowiadają za stabilne połączenie, wymagany antycheat oraz ustawienia klienta."]
+  },
+  {
+    code: "15",
+    ru: ["Порядок рассмотрения нарушений", "Жалобы проверяются судьями по логам и видеоматериалам; при необходимости команда вызывается на разбор."],
+    en: ["Violation review procedure", "Reports are reviewed against logs and recordings; captains may be asked to clarify details."],
+    uk: ["Порядок розгляду порушень", "Скарги перевіряються суддями за логами та відеоматеріалами; за потреби команда викликається на розбір."],
+    pl: ["Tryb rozpatrywania naruszeń", "Zgłoszenia są analizowane na podstawie logów i nagrań; w razie potrzeby kapitan może zostać wezwany do wyjaśnień."]
+  },
+  {
+    code: "16",
+    ru: ["Признание регламента участниками", "Отмечая чекбокс при регистрации, команда подтверждает согласие с текущим регламентом."],
+    en: ["Participant acknowledgment", "Checking the registration box confirms that the team accepts the current rulebook."],
+    uk: ["Визнання регламенту учасниками", "Позначаючи чекбокс під час реєстрації, команда підтверджує згоду з поточним регламентом."],
+    pl: ["Akceptacja regulaminu", "Zaznaczenie pola podczas rejestracji potwierdza akceptację aktualnego regulaminu."]
+  }
 ];
 
 let currentLang = "ru";
