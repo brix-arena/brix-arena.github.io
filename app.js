@@ -55,7 +55,32 @@ const translations = {
     organizers_title:"ORGANIZATORZY <em>PROJEKTU</em>", footer_text:"Niezależny projekt turniejowy Counter-Strike 2.", footer_rights:"Wszelkie prawa do materiałów projektu należą do ich autorów.", admin_title:"PANEL <em>ADMINISTRATORA</em>", admin_desc:"Dostęp wyłącznie dla upoważnionych organizatorów Tati i werbygod.", email:"Konto organizatora (e-mail)", password:"Hasło", admin_login:"Zaloguj się", applications:"ZGŁOSZENIA DRUŻYN", refresh:"Odśwież", logout:"Wyloguj się"
   }
 };
-
+const placeholders = {
+  ru: {
+    team_name: "Например, BRIX Academy",
+    captain: "Игровой ник",
+    contact: "Discord / Telegram",
+    steam: "https://steamcommunity.com/id/..."
+  },
+  en: {
+    team_name: "For example, BRIX Academy",
+    captain: "In-game nickname",
+    contact: "Discord / Telegram",
+    steam: "https://steamcommunity.com/id/..."
+  },
+  uk: {
+    team_name: "Наприклад, BRIX Academy",
+    captain: "Ігровий нік",
+    contact: "Discord / Telegram",
+    steam: "https://steamcommunity.com/id/..."
+  },
+  pl: {
+    team_name: "Np. BRIX Academy",
+    captain: "Nick w grze",
+    contact: "Discord / Telegram",
+    steam: "https://steamcommunity.com/id/..."
+  }
+};
 const rules = [
   {
     code: "01",
