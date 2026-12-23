@@ -208,7 +208,11 @@ function applyLanguage(lang) {
     const key = el.dataset.i18n;
     if (translations[lang][key]) el.innerHTML = translations[lang][key];
   });
-
+const phDict = placeholders[lang] || placeholders.ru;
+  document.querySelectorAll("[data-placeholder]").forEach((el) => {
+    const key = el.dataset.placeholder;
+    if (phDict[key]) el.placeholder = phDict[key];
+  });
   const label = document.getElementById("currentLangLabel");
   if (label) label.textContent = lang.toUpperCase();
 
