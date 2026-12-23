@@ -34,7 +34,18 @@
       <a href="#results" data-i18n="nav_results">Результаты</a>
     </nav>
     <div class="header-actions">
-      <button class="lang-switch" id="langSwitch" type="button">EN</button>
+      <div class="lang-dropdown" id="langDropdown">
+  <button class="lang-toggle" id="langToggle" type="button" aria-haspopup="true" aria-expanded="false">
+    <span id="currentLangLabel">RU</span>
+    <span class="lang-caret">▾</span>
+  </button>
+  <ul class="lang-menu" id="langMenu" role="menu">
+    <li><button type="button" data-lang="ru">🇷🇺 Русский</button></li>
+    <li><button type="button" data-lang="en">🇬🇧 English</button></li>
+    <li><button type="button" data-lang="uk">🇺🇦 Українська</button></li>
+    <li><button type="button" data-lang="pl">🇵🇱 Polski</button></li>
+  </ul>
+</div>
       <a class="button button-small button-red" href="#register" data-i18n="nav_register">Регистрация</a>
     </div>
   </header>
