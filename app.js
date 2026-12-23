@@ -226,18 +226,18 @@ applyLanguage(localStorage.getItem("BRIX ARENA-lang") || "ru");
 function syncToggleAllRulesLabel() {
   const btn = document.getElementById("toggleAllRules");
   if (!btn) return;
-  const allOpen = rules.every(r => openRuleCodes.has(r[0]));
-  btn.textContent = allOpen
-    ? translations[currentLang].rules_collapse_all
-    : translations[currentLang].rules_expand_all;
+  const allOpen = rules.every(r => openRuleCodes.has(r.code));
+  const dict = translations[currentLang] || translations.ru;
+  btn.textContent = allOpen ? dict.rules_collapse_all : dict.rules_expand_all;
 }
 
 function renderRules() {
   const list = document.getElementById("rulesList");
+  if (!list) return;
   list.innerHTML = rules.map(r => {
-    const code = r[0];
-    const title = currentLang === "ru" ? r[1] : r[2];
-    const body = currentLang === "ru" ? r[3] : r[4];
+    const code = r.code;
+    const entry = r[currentLang] || r.ru;
+    const [title, body] = entry;
     const isOpen = openRuleCodes.has(code);
     const panelId = `rule-panel-${code}`;
     return `
