@@ -332,9 +332,12 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  document.getElementById("langSwitch").addEventListener("click", () => {
-    applyLanguage(currentLang === "ru" ? "en" : "ru");
+  document.querySelectorAll("#langMenu [data-lang]").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const lang = btn.dataset.lang;
+    if (lang) applyLanguage(lang);
   });
+});
 
   document.getElementById("toggleAllRules").addEventListener("click", () => {
     const allOpen = rules.every(r => openRuleCodes.has(r.code));
